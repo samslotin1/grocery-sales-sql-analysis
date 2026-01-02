@@ -1,0 +1,7 @@
+sale_date,product,units_sold,revenue
+2025-02-01,Tomatoes,130,1040.0
+2025-02-01,Cucumbers,95,570.0
+2025-02-02,Tomatoes,160,1280.0
+2025-02-02,Peppers,70,490.0
+2025-02-03,Cucumbers,110,660.0
+2025-02-03,Tomatoes,140,1120.0
